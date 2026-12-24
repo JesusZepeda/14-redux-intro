@@ -6,7 +6,7 @@ import App from "./App.jsx";
 
 import store from "./store";
 
-store.dispatch({ type: "account/deposit", payload: 2500 });
+// store.dispatch({ type: "account/deposit", payload: 250 });
 console.log("my store: ", store.getState());
 
 createRoot(document.getElementById("root")).render(

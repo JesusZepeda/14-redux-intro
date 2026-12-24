@@ -28,6 +28,7 @@ const customerSlice = createSlice({
     },
     updateName(state, action) {
       state.fullName = action.payload;
+      console.log("Updating name to: ", action.payload);
     },
   },
 });
